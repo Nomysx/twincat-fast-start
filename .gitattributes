@@ -1,0 +1,30 @@
+# Default: let Git normalize text files
+* text=auto
+
+# TwinCAT writes Windows line endings. Keep them on checkout so files
+# opened and saved in XAE do not show up as fully changed.
+*.sln      text eol=crlf
+*.tsproj   text eol=crlf
+*.tspproj  text eol=crlf
+*.xti      text eol=crlf
+*.plcproj  text eol=crlf
+*.TcPOU    text eol=crlf
+*.TcDUT    text eol=crlf
+*.TcGVL    text eol=crlf
+*.TcIO     text eol=crlf
+*.TcTTO    text eol=crlf
+*.TcVIS    text eol=crlf
+*.TcVMO    text eol=crlf
+*.TcTLO    text eol=crlf
+*.TcTLEO   text eol=crlf
+*.TcGTLO   text eol=crlf
+*.TcGTO    text eol=crlf
+*.TcIPO    text eol=crlf
+*.TcRMO    text eol=crlf
+*.st       text eol=crlf
+
+# Binary content
+*.png binary
+*.jpg binary
+*.bmp binary
+*.ico binary
