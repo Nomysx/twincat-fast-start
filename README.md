@@ -24,6 +24,8 @@ Engineers who know basic PLC concepts (inputs, outputs, scan cycle) and want a w
 | `docs/` | Step by step guides, numbered in the order you will need them |
 | `src/` | Example PLC code in plain Structured Text (`.st`) so it is readable on GitHub and easy to paste |
 | `tools/ads/` | Small Python script that reads and writes PLC variables with `pyads` |
+| `vision/` | TwinCAT 3 Vision: guides, full PLC API reference, all official samples as plain Structured Text |
+| `tools/vision/` | Scripts that regenerate the Vision reference, samples and manual map from Beckhoff's sources |
 | `.gitignore` | Ignore rules for TwinCAT build output and user files |
 | `.gitattributes` | Line ending rules that match what TwinCAT writes |
 
@@ -36,6 +38,15 @@ Engineers who know basic PLC concepts (inputs, outputs, scan cycle) and want a w
 - [05 TwinCAT and Git](docs/05-version-control.md)
 - [06 ADS communication from Python](docs/06-ads-python.md)
 - [Troubleshooting](docs/troubleshooting.md)
+
+## TwinCAT Vision
+
+The [vision/](vision/README.md) folder collects everything needed to program TwinCAT 3 Vision (TF7xxx) in one readable place:
+
+- [Seven guides](vision/README.md#what-is-in-this-folder) from installation to troubleshooting, including a [cookbook](vision/guides/06-cookbook.md) that maps inspection tasks to functions and samples
+- A [complete PLC API reference](vision/reference/README.md) with signatures, required licenses and links to the samples that use each function, also as JSON
+- All [47 official samples](vision/samples/README.md) converted from TwinCAT XML to plain `.st` files
+- A [map of the Infosys manual](vision/manual-map.md), including pages the site menu does not show
 
 ## The example program
 
