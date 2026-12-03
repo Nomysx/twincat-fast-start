@@ -1,3 +1,4 @@
 requests>=2.28
 beautifulsoup4>=4.12
 truststore>=0.9
+onnx>=1.14  # only needed for onnx_inspect.py

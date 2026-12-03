@@ -12,7 +12,7 @@ Beckhoff's information on it is spread over three places, and none of them is ea
 
 ## What is in this folder
 
-**[guides/](guides/)** Seven short guides written for this repository, in the order you need them:
+**[guides/](guides/)** Eleven guides written for this repository. The first seven are the basics in the order you need them, the last four go deeper into specific topics:
 
 1. [Overview, products and licenses](guides/01-overview.md)
 2. [Installation and system setup](guides/02-installation-and-setup.md)
@@ -21,12 +21,16 @@ Beckhoff's information on it is spread over three places, and none of them is ea
 5. [Image acquisition and triggering](guides/05-image-acquisition.md)
 6. [Cookbook: which functions and samples for which task](guides/06-cookbook.md)
 7. [Troubleshooting](guides/07-troubleshooting.md)
+8. [Camera calibration: from pixels to millimeters](guides/08-camera-calibration.md)
+9. [Vision Job Pool and job tasks: using more CPU cores](guides/09-job-pool-and-job-tasks.md)
+10. [Beckhoff cameras: licenses, configuration, Initialization Commands, diagnostics](guides/10-beckhoff-cameras.md)
+11. [Machine learning and neural networks: running ONNX models from the PLC](guides/11-machine-learning-and-neural-networks.md)
 
 **[reference/](reference/README.md)** The complete PLC API, generated from Infosys: about 690 functions in 24 groups, 25 function blocks with their methods, 95 enums, 32 structs and 118 interfaces. Each entry has its signature, the license it needs, a link to the original page and links to the samples that use it. Also available as [api.json](reference/api.json) for scripts and search tools.
 
 **[samples/](samples/README.md)** All official samples converted to `.st` files you can read on GitHub, search with grep and paste into XAE.
 
-**[examples/](examples/)** Example programs written for this repository. [part-counter](examples/part-counter/MAIN.st) is a complete small application used in the guides.
+**[examples/](examples/)** Example programs written for this repository. [part-counter](examples/part-counter/MAIN.st) is a complete small application used in the guides. [onnx-classifier](examples/onnx-classifier/MAIN.st) loads an ONNX model and classifies every camera image, as described in guide 11. [onnx-pipeline](examples/onnx-pipeline/README.md) is the full version for a machine: camera, your own ONNX model, results to I/O and HMI, with a step by step walkthrough for people new to TwinCAT.
 
 **[manual-map.md](manual-map.md)** Every guide page of the Infosys manual in one tree, including the pages the site menu hides.
 
@@ -42,7 +46,9 @@ python extract_reference.py
 python map_manual.py
 ```
 
-Run the samples step first, because the reference links each function to the samples that call it. Page downloads are cached in `tools/vision/.cache` (ignored by Git). Use `--no-cache` on `extract_reference.py` to force a fresh download.
+Run the samples step first, because the reference links each function to the samples that call it.
+
+`tools/vision/onnx_inspect.py` is a separate helper for neural network work. It reads an ONNX file and prints its inputs, outputs and operators together with the matching PLC constants (it needs `pip install onnx`). Page downloads are cached in `tools/vision/.cache` (ignored by Git). Use `--no-cache` on `extract_reference.py` to force a fresh download.
 
 ## Copyright
 

@@ -76,8 +76,9 @@ If you only want to try the software, skip all of this and use a File Source, wh
 | Recorded camera streams | `C:\Users\Public\TcVision\CameraStreams` |
 | Images read or written by the PLC | `C:\Users\Public\TcVision\Images` |
 | Containers | `C:\Users\Public\TcVision\Containers` |
-| Machine learning models | `C:\Users\Public\TcVision\MlModels` |
+| Machine learning models and ONNX files | `C:\Users\Public\TcVision\MlModels` |
 | Calibration results | `C:\Users\Public\TcVision\CalibrationResults` |
+| Individual calibration patterns (engineering PC) | `C:\Users\Public\TcVision\CalibrationPattern` |
 
 On industrial PCs with a write filter, make sure these folders are excluded from it, or data will be lost on reboot.
 

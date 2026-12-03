@@ -101,7 +101,7 @@ Add a timeout on `bWaiting` so a lost trigger does not stall the machine.
 
 Two other modes exist: **SingleFrame** (one image per `AcquisitionStart`) and **MultiFrame** (a fixed number of images per start). They are less common. The [Image acquisition and trigger](https://infosys.beckhoff.com/content/1033/tf7xxx_tc3_vision/6309749003.html) pages describe them.
 
-Feature names differ between camera makers. Check the camera manual when a name above does not exist.
+Feature names differ between camera makers. Check the camera manual when a name above does not exist. Settings made in the Configuration Assistant are lost when the camera restarts unless you store them as Initialization Commands, see [10](10-beckhoff-cameras.md#initialization-commands).
 
 ## File Source
 
@@ -116,7 +116,7 @@ A File Source is meant for individual images. To replay a recorded camera stream
 
 ## Pixel formats
 
-Cameras often send packed or Bayer formats to save bandwidth. Packed formats are unpacked automatically in `GetCurrentImage()`. Bayer images must be converted with `F_VN_ConvertColorSpace` (for example `TCVN_CST_Bayer_RG_TO_RGB`) right after acquisition, before any other processing. This matters most for functions that interpolate, such as lens distortion correction, rotation and calibration.
+Cameras often send packed or Bayer formats to save bandwidth. Packed formats are unpacked automatically in `GetCurrentImage()`. Bayer images must be converted with `F_VN_ConvertColorSpace` (for example `TCVN_CST_BAYER_RG_TO_RGB`) right after acquisition, before any other processing. This matters most for functions that interpolate, such as lens distortion correction, rotation and calibration.
 
 ## Related samples
 

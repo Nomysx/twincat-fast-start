@@ -58,6 +58,7 @@ The example is short on purpose, but every Vision program you write will have th
 
 - The official [FirstSteps](../samples/FirstSteps/FirstSteps/MAIN.st) sample is the minimal version: acquisition and display, nothing else.
 - [06 Cookbook](06-cookbook.md) maps common inspection tasks to functions and samples.
+- To run your own neural network on the images, follow the [ONNX inspection pipeline](../examples/onnx-pipeline/README.md) example.
 - To react to a part arriving instead of processing a stream, switch the camera to triggered mode. See [05 Image acquisition](05-image-acquisition.md#triggered-acquisition).
 
 Next: [04 Programming model](04-programming-model.md)

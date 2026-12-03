@@ -64,7 +64,7 @@ Results are in pixels. To get millimeters, calibrate the camera.
 
 ## Real-world coordinates
 
-Calibrate the camera with a pattern (chessboard or circle grid) using the Calibration Assistant on the camera object, or from the PLC. Then convert image points to world points with `F_VN_TransformCoordinatesImageToWorld_Point` or `..._Container`. The [CalibrationAsymCircle](../samples/Assistants/Calibration/CalibrationAsymCircle/MAIN.st) sample does both, and the [Camera Calibration](https://infosys.beckhoff.com/content/1033/tf7xxx_tc3_vision/4334355595.html) page describes the patterns.
+Calibrate the camera with a pattern (chessboard or circle grid) using the Calibration Assistant on the camera object, or from the PLC. Then convert image points to world points with `F_VN_TransformCoordinatesImageToWorld_Point` or `..._Container`. The [CalibrationAsymCircle](../samples/Assistants/Calibration/CalibrationAsymCircle/MAIN.st) sample does both. Guide [08](08-camera-calibration.md) covers patterns, the assistant, PLC calibration and lens distortion in detail.
 
 ## Reading codes and text
 
@@ -96,7 +96,7 @@ Code reading returns `S_FALSE` when no code was found. That is a valid result, n
 
 Classic machine learning (classification, clustering, regression, novelty detection) works on feature values you extract from the image yourself, such as contour area, average brightness or color values. The samples show the full workflow, including collecting training data in the PLC: [ML_Classification](../samples/Functions/MachineLearning/ML_Classification/MAIN.st), [ML_Clustering](../samples/Functions/MachineLearning/ML_Clustering/MAIN.st), [ML_Regression](../samples/Functions/MachineLearning/ML_Regression/MAIN.st), [ML_NoveltyDetection](../samples/Functions/MachineLearning/ML_NoveltyDetection/MAIN.st) and [ML_FeaturePreprocessing](../samples/Functions/MachineLearning/ML_FeaturePreprocessing/MAIN.st). Function list: [machine learning reference](../reference/functions/machine-learning.md).
 
-Neural networks trained elsewhere (for example exported to ONNX) are loaded with `FB_VN_ReadNeuralNetwork` and run with `F_VN_ExecuteNeuralNetwork` and its variants. See the [NeuralNetwork](../samples/Functions/NeuralNetwork/NeuralNetwork/MAIN.st) sample and the Neural Network Compatibility Check tool listed in the [manual map](../manual-map.md).
+Neural networks trained elsewhere (for example exported to ONNX) are loaded with `FB_VN_ReadNeuralNetwork` and run with `F_VN_ExecuteNeuralNetwork` and its variants. See the [NeuralNetwork](../samples/Functions/NeuralNetwork/NeuralNetwork/MAIN.st) sample, the [onnx-classifier](../examples/onnx-classifier/MAIN.st) example, and guide [11](11-machine-learning-and-neural-networks.md) for the full path from training to PLC, including export, the compatibility check and preprocessing.
 
 ## Showing and saving results
 
